@@ -1,0 +1,19 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #007acc, #00c9a7);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.clock-container {
+  text-align: center;
+}
+
+#clock {
+  font-size: 80px;
+  font-weight: bold;
+}
